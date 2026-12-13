@@ -1,12 +1,14 @@
-<p align="center">
-  <img src="./assets/banner.jpg" alt="Bernard Marfo Adjei" width="100%" />
-</p>
+<img align="right" src="./assets/banner.jpg" alt="Robot reading on a wooden bench" width="230" />
 
 ## Bernard Marfo Adjei
 
 MPhil student in Intelligent Computing Systems at **Ashesi University**, mostly interested in how far we can push machine learning when compute, memory, power, or data are tight.
 
 Right now I split my time between research in physics-informed graph neural networks, African speech/language modeling, and software engineering at **Adaptive Computer Solutions**.
+
+[LinkedIn](https://www.linkedin.com/in/bernardmarfoadjei) · [Email](mailto:bernard.m.adjei@gmail.com)
+
+<br clear="right" />
 
 ### Selected Code
 
@@ -15,7 +17,3 @@ Right now I split my time between research in physics-informed graph neural netw
 - [**What Did My MP Say?**](https://github.com/ASU-MICS-2028/nlp-group-1-capstone): Cited question answering over Ghanaian Parliamentary Hansards, comparing hybrid RAG against parametric memory (MeMo).
 - [**Responsible Credit Scoring (NkwaPay)**](https://github.com/ASU-MICS-2028/mle-group-2-prosit-2): Default-risk modeling, probability calibration, leakage audits, and Kenya-to-Ghana domain-shift analysis.
 - [**SmartCity Accra**](https://github.com/ASU-MICS-2028/cc-group-1-prosit-3): City-scale IoT analytics with AWS EMR MapReduce, grid/traffic state estimation, and a .NET backend.
-
-### Links
-
-[LinkedIn](https://www.linkedin.com/in/bernardmarfoadjei) · [Email](mailto:bernard.m.adjei@gmail.com)
