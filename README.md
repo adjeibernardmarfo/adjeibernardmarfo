@@ -2,9 +2,9 @@
 
 # Bernard Marfo Adjei
 
-MPhil student in **Intelligent Computing Systems** at **Ashesi University**, deeply focused on how far we can push machine learning when compute, memory, power, or data are severely constrained.
+MPhil student in **Intelligent Computing Systems** at **Ashesi University** and Software Engineer at **Adaptive Computer Solutions**.
 
-Right now I split my time between research in physics-informed graph neural networks, African speech and language modeling, and software engineering at **Adaptive Computer Solutions**.
+Deeply focused on how far machine learning can be pushed when compute, memory, power, or data are severely constrained: from shrinking 100+ MB models toward 256 KB to keeping physical and language models reliable in the real world.
 
 <p>
   <img src="https://img.shields.io/badge/Physics--Informed%20GNNs-0E7490?style=for-the-badge" alt="Physics-Informed GNNs" />
