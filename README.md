@@ -2,7 +2,7 @@
 
 # Bernard Marfo Adjei
 
-MPhil student in **Intelligent Computing Systems** at **Ashesi University**, interested in how far we can push machine learning when compute, memory, power, or data are tight.
+MPhil student in **Intelligent Computing Systems** at **Ashesi University**, deeply focused on how far we can push machine learning when compute, memory, power, or data are severely constrained.
 
 Right now I split my time between research in physics-informed graph neural networks, African speech and language modeling, and software engineering at **Adaptive Computer Solutions**.
 
