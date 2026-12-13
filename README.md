@@ -1,10 +1,12 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Bernard Marfo Adjei" width="100%" />
+  <img src="./assets/banner.jpg" alt="Bernard Marfo Adjei" width="100%" />
 </p>
 
-I'm an MPhil student in Intelligent Computing Systems at **Ashesi University**, mostly interested in how far we can push machine learning when compute, memory, power, or data are tight.
+## Bernard Marfo Adjei
 
-Right now I split my time between research in physics-informed graph neural networks, African speech/language modeling, and building software systems at **Adaptive Computer Solutions**.
+MPhil student in Intelligent Computing Systems at **Ashesi University**, mostly interested in how far we can push machine learning when compute, memory, power, or data are tight.
+
+Right now I split my time between research in physics-informed graph neural networks, African speech/language modeling, and software engineering at **Adaptive Computer Solutions**.
 
 ### Selected Code
 
@@ -17,7 +19,3 @@ Right now I split my time between research in physics-informed graph neural netw
 ### Links
 
 [LinkedIn](https://www.linkedin.com/in/bernardmarfoadjei) · [Email](mailto:bernard.m.adjei@gmail.com)
-
-<p align="center">
-  <img src="./assets/footer.svg" alt="" width="100%" />
-</p>
