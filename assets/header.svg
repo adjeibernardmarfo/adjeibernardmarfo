@@ -1,54 +1,54 @@
-<svg width="900" height="230" viewBox="0 0 900 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="210" viewBox="0 0 900 210" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="230" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0B1120"/>
       <stop offset="55%" stop-color="#0F172A"/>
       <stop offset="100%" stop-color="#111C33"/>
     </linearGradient>
 
     <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.26"/>
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
 
     <radialGradient id="glowEmerald" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#34D399" stop-opacity="0.22"/>
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.20"/>
       <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
     </radialGradient>
 
     <linearGradient id="waveGrad1" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.05"/>
-      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.45"/>
-      <stop offset="70%" stop-color="#34D399" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.1"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.04"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.42"/>
+      <stop offset="70%" stop-color="#34D399" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.08"/>
     </linearGradient>
 
     <linearGradient id="waveGrad2" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.05"/>
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.08"/>
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.04"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.06"/>
     </linearGradient>
 
     <pattern id="sciGrid" width="30" height="30" patternUnits="userSpaceOnUse">
-      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.65"/>
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.6"/>
     </pattern>
 
     <clipPath id="cardClip">
-      <rect x="0.5" y="0.5" width="899" height="229" rx="12"/>
+      <rect x="0.5" y="0.5" width="899" height="209" rx="12"/>
     </clipPath>
 
     <style>
       .name {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-        font-size: 31px;
+        font-size: 32px;
         font-weight: 700;
         fill: #F8FAFC;
-        letter-spacing: -0.4px;
+        letter-spacing: -0.5px;
       }
       .subtitle {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
         font-size: 14.5px;
-        font-weight: 500;
+        font-weight: 400;
         fill: #94A3B8;
       }
       .focus {
@@ -61,11 +61,6 @@
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
         font-size: 10.5px;
         fill: #64748B;
-      }
-      .pill-text {
-        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-        font-size: 10.5px;
-        fill: #CBD5E1;
       }
       .edge-base {
         stroke: #334155;
@@ -139,101 +134,77 @@
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <!-- Background -->
-    <rect width="900" height="230" fill="url(#bgGrad)"/>
-    <rect width="900" height="230" fill="url(#sciGrid)"/>
+    <rect width="900" height="210" fill="url(#bgGrad)"/>
+    <rect width="900" height="210" fill="url(#sciGrid)"/>
 
-    <!-- Ambient scientific glow behind graph -->
-    <circle cx="720" cy="108" r="145" fill="url(#glowCyan)"/>
-    <circle cx="805" cy="145" r="110" fill="url(#glowEmerald)"/>
+    <circle cx="725" cy="98" r="140" fill="url(#glowCyan)"/>
+    <circle cx="805" cy="135" r="105" fill="url(#glowEmerald)"/>
 
-    <!-- Animated AC / Signal Waveforms along bottom -->
+    <!-- Animated Signal Waveforms -->
     <g class="wave-move" opacity="0.9">
-      <path d="M 0 194 Q 45 174 90 194 T 180 194 T 270 194 T 360 194 T 450 194 T 540 194 T 630 194 T 720 194 T 810 194 T 900 194 T 990 194 T 1080 194"
-            fill="none" stroke="url(#waveGrad1)" stroke-width="1.6"/>
+      <path d="M 0 176 Q 45 158 90 176 T 180 176 T 270 176 T 360 176 T 450 176 T 540 176 T 630 176 T 720 176 T 810 176 T 900 176 T 990 176 T 1080 176"
+            fill="none" stroke="url(#waveGrad1)" stroke-width="1.5"/>
     </g>
-    <g class="wave-move-slow" opacity="0.75">
-      <path d="M 0 202 Q 45 216 90 202 T 180 202 T 270 202 T 360 202 T 450 202 T 540 202 T 630 202 T 720 202 T 810 202 T 900 202 T 990 202 T 1080 202"
-            fill="none" stroke="url(#waveGrad2)" stroke-width="1.2"/>
+    <g class="wave-move-slow" opacity="0.7">
+      <path d="M 0 184 Q 45 196 90 184 T 180 184 T 270 184 T 360 184 T 450 184 T 540 184 T 630 184 T 720 184 T 810 184 T 900 184 T 990 184 T 1080 184"
+            fill="none" stroke="url(#waveGrad2)" stroke-width="1.1"/>
     </g>
 
     <!-- Left Content -->
-    <g transform="translate(42, 40)">
-      <!-- Top eyebrow -->
+    <g transform="translate(46, 52)">
       <circle cx="5" cy="0" r="3.5" fill="#34D399"/>
-      <text x="16" y="4" class="mono-label">ASHESI UNIVERSITY · MPHIL INTELLIGENT COMPUTING SYSTEMS · ACCRA, GHANA</text>
+      <text x="16" y="4" class="mono-label">ACCRA, GHANA · ASHESI UNIVERSITY (MPHIL)</text>
 
-      <!-- Name -->
-      <text x="0" y="46" class="name">Bernard Marfo Adjei</text>
+      <text x="0" y="48" class="name">Bernard Marfo Adjei</text>
 
-      <!-- Subtitle -->
-      <text x="0" y="74" class="subtitle">Machine Learning Researcher &amp; Software Engineer · Mastercard Foundation Scholar</text>
+      <text x="0" y="78" class="subtitle">Working on physics-informed ML, African speech &amp; NLP, and edge AI.</text>
 
-      <!-- Formula / Research tagline with subtle blinking cursor -->
-      <text x="0" y="104" class="focus">&gt; physics-informed GNNs · African ASR &amp; NLP · edge AI (TinyML)<tspan class="cursor">_</tspan></text>
-
-      <!-- Minimal tag pills -->
-      <g transform="translate(0, 124)">
-        <rect x="0" y="0" width="112" height="22" rx="4" fill="#1E293B" stroke="#334155" stroke-width="0.9"/>
-        <text x="12" y="14.5" class="pill-text">PyTorch · PyG</text>
-
-        <rect x="122" y="0" width="136" height="22" rx="4" fill="#1E293B" stroke="#334155" stroke-width="0.9"/>
-        <text x="134" y="14.5" class="pill-text">Whisper · LoRA · RAG</text>
-
-        <rect x="268" y="0" width="144" height="22" rx="4" fill="#1E293B" stroke="#334155" stroke-width="0.9"/>
-        <text x="280" y="14.5" class="pill-text">Python · C/C++ · C#</text>
-      </g>
+      <text x="0" y="108" class="focus">&gt; shrinking 100 MB models toward 256 KB without losing what matters<tspan class="cursor">_</tspan></text>
     </g>
 
-    <!-- Right Scientific Graph Neural Network / Power Grid Visualization -->
-    <g transform="translate(595, 22)">
-      <!-- Coordinate frame label -->
-      <text x="168" y="12" class="mono-label">V = |V|e^(jθ) · Y_bus</text>
+    <!-- Right Scientific Graph Visualization -->
+    <g transform="translate(595, 14)">
+      <text x="168" y="14" class="mono-label">V = |V|e^(jθ) · Y_bus</text>
 
-      <!-- Graph Edges (base) -->
-      <line x1="48"  y1="56"  x2="132" y2="42"  class="edge-base"/>
-      <line x1="132" y1="42"  x2="224" y2="62"  class="edge-base"/>
-      <line x1="48"  y1="56"  x2="92"  y2="118" class="edge-base"/>
-      <line x1="132" y1="42"  x2="164" y2="108" class="edge-base"/>
-      <line x1="224" y1="62"  x2="164" y2="108" class="edge-base"/>
-      <line x1="92"  y1="118" x2="164" y2="108" class="edge-base"/>
-      <line x1="92"  y1="118" x2="138" y2="168" class="edge-base"/>
-      <line x1="164" y1="108" x2="236" y2="152" class="edge-base"/>
-      <line x1="138" y1="168" x2="236" y2="152" class="edge-base"/>
-      <line x1="224" y1="62"  x2="254" y2="112" class="edge-base"/>
-      <line x1="254" y1="112" x2="236" y2="152" class="edge-base"/>
+      <line x1="48"  y1="54"  x2="132" y2="40"  class="edge-base"/>
+      <line x1="132" y1="40"  x2="224" y2="58"  class="edge-base"/>
+      <line x1="48"  y1="54"  x2="92"  y2="112" class="edge-base"/>
+      <line x1="132" y1="40"  x2="164" y2="102" class="edge-base"/>
+      <line x1="224" y1="58"  x2="164" y2="102" class="edge-base"/>
+      <line x1="92"  y1="112" x2="164" y2="102" class="edge-base"/>
+      <line x1="92"  y1="112" x2="138" y2="158" class="edge-base"/>
+      <line x1="164" y1="102" x2="236" y2="144" class="edge-base"/>
+      <line x1="138" y1="158" x2="236" y2="144" class="edge-base"/>
+      <line x1="224" y1="58"  x2="254" y2="106" class="edge-base"/>
+      <line x1="254" y1="106" x2="236" y2="144" class="edge-base"/>
 
-      <!-- Animated Message-Passing Pulses -->
-      <line x1="48"  y1="56"  x2="132" y2="42"  class="edge-pulse"/>
-      <line x1="132" y1="42"  x2="224" y2="62"  class="edge-pulse-2"/>
-      <line x1="132" y1="42"  x2="164" y2="108" class="edge-pulse-3"/>
-      <line x1="92"  y1="118" x2="164" y2="108" class="edge-pulse"/>
-      <line x1="164" y1="108" x2="236" y2="152" class="edge-pulse-2"/>
-      <line x1="48"  y1="56"  x2="92"  y2="118" class="edge-pulse-3"/>
-      <line x1="138" y1="168" x2="236" y2="152" class="edge-pulse"/>
-      <line x1="224" y1="62"  x2="254" y2="112" class="edge-pulse-3"/>
+      <line x1="48"  y1="54"  x2="132" y2="40"  class="edge-pulse"/>
+      <line x1="132" y1="40"  x2="224" y2="58"  class="edge-pulse-2"/>
+      <line x1="132" y1="40"  x2="164" y2="102" class="edge-pulse-3"/>
+      <line x1="92"  y1="112" x2="164" y2="102" class="edge-pulse"/>
+      <line x1="164" y1="102" x2="236" y2="144" class="edge-pulse-2"/>
+      <line x1="48"  y1="54"  x2="92"  y2="112" class="edge-pulse-3"/>
+      <line x1="138" y1="158" x2="236" y2="144" class="edge-pulse"/>
+      <line x1="224" y1="58"  x2="254" y2="106" class="edge-pulse-3"/>
 
-      <!-- Nodes + Breathing Rings -->
-      <circle cx="164" cy="108" r="9" class="node-ring"/>
-      <circle cx="164" cy="108" r="6" fill="#38BDF8" stroke="#0F172A" stroke-width="1.8"/>
+      <circle cx="164" cy="102" r="9" class="node-ring"/>
+      <circle cx="164" cy="102" r="6" fill="#38BDF8" stroke="#0F172A" stroke-width="1.8"/>
 
-      <circle cx="132" cy="42"  r="8" class="node-ring-delay"/>
-      <circle cx="132" cy="42"  r="5.5" fill="#34D399" stroke="#0F172A" stroke-width="1.8"/>
+      <circle cx="132" cy="40"  r="8" class="node-ring-delay"/>
+      <circle cx="132" cy="40"  r="5.5" fill="#34D399" stroke="#0F172A" stroke-width="1.8"/>
 
-      <circle cx="48"  cy="56"  r="5" fill="#818CF8" stroke="#0F172A" stroke-width="1.6"/>
-      <circle cx="224" cy="62"  r="5.5" fill="#38BDF8" stroke="#0F172A" stroke-width="1.6"/>
-      <circle cx="92"  cy="118" r="5.5" fill="#34D399" stroke="#0F172A" stroke-width="1.6"/>
-      <circle cx="138" cy="168" r="4.8" fill="#818CF8" stroke="#0F172A" stroke-width="1.6"/>
-      <circle cx="254" cy="112" r="4.8" fill="#CBD5E1" stroke="#0F172A" stroke-width="1.6"/>
-      <circle cx="236" cy="152" r="7.5" class="node-ring"/>
-      <circle cx="236" cy="152" r="5" fill="#38BDF8" stroke="#0F172A" stroke-width="1.6"/>
+      <circle cx="48"  cy="54"  r="5" fill="#818CF8" stroke="#0F172A" stroke-width="1.6"/>
+      <circle cx="224" cy="58"  r="5.5" fill="#38BDF8" stroke="#0F172A" stroke-width="1.6"/>
+      <circle cx="92"  cy="112" r="5.5" fill="#34D399" stroke="#0F172A" stroke-width="1.6"/>
+      <circle cx="138" cy="158" r="4.8" fill="#818CF8" stroke="#0F172A" stroke-width="1.6"/>
+      <circle cx="254" cy="106" r="4.8" fill="#CBD5E1" stroke="#0F172A" stroke-width="1.6"/>
+      <circle cx="236" cy="144" r="7.5" class="node-ring"/>
+      <circle cx="236" cy="144" r="5" fill="#38BDF8" stroke="#0F172A" stroke-width="1.6"/>
 
-      <!-- Bus indices -->
-      <text x="174" y="102" class="mono-label">b_i</text>
-      <text x="142" y="37"  class="mono-label">b_j</text>
+      <text x="174" y="96" class="mono-label">b_i</text>
+      <text x="142" y="35" class="mono-label">b_j</text>
     </g>
   </g>
 
-  <!-- Crisp border -->
-  <rect x="0.5" y="0.5" width="899" height="229" rx="12" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="0.5" y="0.5" width="899" height="209" rx="12" stroke="#1E293B" stroke-width="1.2"/>
 </svg>
