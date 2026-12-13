@@ -1,19 +1,29 @@
-<img align="right" src="./assets/banner.jpg" alt="Robot reading on a wooden bench" width="230" />
+<img align="right" src="./assets/banner.jpg" alt="Robot reading on a wooden bench" width="245" />
 
-## Bernard Marfo Adjei
+# Bernard Marfo Adjei
 
-MPhil student in Intelligent Computing Systems at **Ashesi University**, mostly interested in how far we can push machine learning when compute, memory, power, or data are tight.
+MPhil student in **Intelligent Computing Systems** at **Ashesi University**, interested in how far we can push machine learning when compute, memory, power, or data are tight.
 
-Right now I split my time between research in physics-informed graph neural networks, African speech/language modeling, and software engineering at **Adaptive Computer Solutions**.
+Right now I split my time between research in physics-informed graph neural networks, African speech and language modeling, and software engineering at **Adaptive Computer Solutions**.
 
-[LinkedIn](https://www.linkedin.com/in/bernardmarfoadjei) · [Email](mailto:bernard.m.adjei@gmail.com)
+<p>
+  <img src="https://img.shields.io/badge/Physics--Informed%20GNNs-0E7490?style=for-the-badge" alt="Physics-Informed GNNs" />
+  <img src="https://img.shields.io/badge/African%20Speech%20%26%20NLP-0F766E?style=for-the-badge" alt="African Speech & NLP" />
+  <img src="https://img.shields.io/badge/Edge%20AI%20%2F%20TinyML-9A3412?style=for-the-badge" alt="Edge AI / TinyML" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=38BDF8" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-1E293B?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-1E293B?style=flat-square&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/C%2FC%2B%2B-1E293B?style=flat-square&logo=cplusplus&logoColor=60A5FA" alt="C/C++" />
+  <img src="https://img.shields.io/badge/C%23%20%2F%20.NET-1E293B?style=flat-square&logo=dotnet&logoColor=A78BFA" alt="C# / .NET" />
+  <img src="https://img.shields.io/badge/React%20%2F%20TS-1E293B?style=flat-square&logo=typescript&logoColor=38BDF8" alt="React / TS" />
+</p>
+
+<p>
+  <a href="https://www.linkedin.com/in/bernardmarfoadjei"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:bernard.m.adjei@gmail.com"><img src="https://img.shields.io/badge/Email-0F766E?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 <br clear="right" />
-
-### Selected Code
-
-- [**Physics-Informed Spatiotemporal GNNs for Optimal Power Flow**](https://github.com/MajidMalori/Optimal-Power-Flow-Prediction-Using-Physics-Informed-Spatiotemporal-Graph-Neural-Network-): Graph and recurrent models in PyTorch Geometric for real-time AC power flow and OPF under renewables, outages, and noisy sensors.
-- [**Clinical Speech Recognition (AfriSpeech-200)**](https://github.com/ASU-MICS-2028/nlp-group-1-prosit-3): From-scratch BiLSTM+CTC compared against wav2vec 2.0, Whisper, and per-hospital LoRA adapters across 104 African accents.
-- [**What Did My MP Say?**](https://github.com/ASU-MICS-2028/nlp-group-1-capstone): Cited question answering over Ghanaian Parliamentary Hansards, comparing hybrid RAG against parametric memory (MeMo).
-- [**Responsible Credit Scoring (NkwaPay)**](https://github.com/ASU-MICS-2028/mle-group-2-prosit-2): Default-risk modeling, probability calibration, leakage audits, and Kenya-to-Ghana domain-shift analysis.
-- [**SmartCity Accra**](https://github.com/ASU-MICS-2028/cc-group-1-prosit-3): City-scale IoT analytics with AWS EMR MapReduce, grid/traffic state estimation, and a .NET backend.
